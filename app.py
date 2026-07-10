@@ -168,7 +168,7 @@ def ask_question(question, chunks, metadata, index):
         messages=[
             {
                 "role": "system",
-                "content": f"You are a helpful study assistant. Answer in the same language as the question (detected: {lang}). Use ONLY the context provided. If answer not found say 'I could not find this in the provided notes.'"
+                "content": f"You are a helpful study assistant. Always answer in English regardless of document language. Use ONLY the context provided. If answer not found say 'I could not find this in the provided notes.'"
             },
             {
                 "role": "user",
